@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Selected Theme Background Colors (Light Mode) -->
+    <color name="bg_pink">#FFFCE4EC</color>
+    <color name="card_pink">#FFF8BBD0</color>
+    <color name="accent_pink">#FFD81B60</color>
+
+    <color name="bg_blue">#FFE3F2FD</color>
+    <color name="card_blue">#FFBBDEFB</color>
+    <color name="accent_blue">#FF1565C0</color>
+
+    <color name="bg_purple">#FFF3E5F5</color>
+    <color name="card_purple">#FFE1BEE7</color>
+    <color name="accent_purple">#FF6A1B9A</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="bg_dark">#FF121212</color>
+    <color name="card_dark">#FF1E1E1E</color>
+    <color name="input_bg_dark">#FF252525</color>
+    <color name="input_stroke_dark">#FF4A4A4A</color>
+    <color name="text_primary_dark">#FFFFFFFF</color>
+    <color name="text_secondary_dark">#FFB8B8B8</color>
+    <color name="hint_dark">#FF9E9E9E</color>
+
+    <!-- Light Mode Text & Input Colors -->
+    <color name="input_bg_light">#FFFFFFFF</color>
+    <color name="input_stroke_light">#FFBDBDBD</color>
+    <color name="text_primary_light">#FF1A1A1A</color>
+    <color name="text_secondary_light">#FF555555</color>
+    <color name="hint_light">#FF757575</color>
+
+    <!-- Button Color -->
+    <color name="btn_create_card_blue">#FF1976D2</color>
+
+    <!-- Status Button Colors -->
+    <color name="status_active_green">#FF2E7D32</color>
+    <color name="status_inactive_red">#FFC62828</color>
+</resources>

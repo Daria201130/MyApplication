@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_pink"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="28dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnPrevImage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="#F5F9FF"
+            android:contentDescription="@string/desc_previous_image"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_arrow_left" />
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginHorizontal="24dp"
+            android:background="@drawable/bg_circle_mask"
+            android:contentDescription="@string/desc_profile_image"
+            android:scaleType="centerCrop"
+            android:src="@drawable/image1" />
+
+        <ImageButton
+            android:id="@+id/btnNextImage"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="#F5F9FF"
+            android:contentDescription="@string/desc_next_image"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_arrow_right" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvFullNameLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:text="Full name"
+        android:textColor="#4D4848"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_input_light"
+        android:hint="Enter Full name "
+        android:paddingHorizontal="16dp"
+        android:textColor="#12648484"
+        android:textColorHint="@color/hint_light"
+        android:textSize="16sp" />
+
+
+    <TextView
+        android:id="@+id/tvDobLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:text="Date of birth"
+        android:textColor="#4D4848"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etDateOfBirth"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginBottom="20dp"
+        />
+
+    <TextView
+        android:id="@+id/tvBgColorLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Choose Background Color"
+        android:textColor="#4D4848"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rgBackgroundColor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbPink"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Pink"
+            android:textColor="#4D4848"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/rbBlue"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Blue"
+            android:textColor="#4D4848"
+            android:textSize="15sp" />
+
+        <RadioButton
+            android:id="@+id/rbPurple"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Purple"
+            android:textColor="#4D4848"
+            android:textSize="15sp" />
+
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvDarkModeLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Dark Mode"
+            android:textColor="#0F0D0D"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Switch
+            android:id="@+id/switchDarkMode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/label_dark_mode"
+            />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+
+    <Button
+        android:id="@+id/btnCreateCard"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#43B3AF"
+        android:text="CREATE CARD"
+        android:textColor="#FAF8F8"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
